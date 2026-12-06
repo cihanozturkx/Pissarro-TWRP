@@ -14,11 +14,14 @@
 - fastboot flash boot_ab boot.img
 - Use RO2RW and DFE to disable AVB and encryption in your super.img
 - Format data
-- Done
+- Reboot
 
 # 🔄 Installation on a kernel that already includes TWRP/OFOX
+- If you have installed Magisk before it will be wiped
 - Download twrp-raw image
 - From recovery choose - install ramdisk
+- Choose twrp-raw
+- Reboot
 
 # 🔬 Not Tested
 - Android 15/16/17+ ROMs
@@ -33,5 +36,5 @@
 - Xiaomi 11i Hypercharge
 
 # 📝 Notes
-- LK image has hardcoded verifications. To bypass dm-verity corruptions you need to use a custom LK.img (like Kaeru) RO2RW and DFE NEO.
-- As you may noticed there are no recovery partition for Pissarro, it's in the boot image.
+- LK image has hardcoded verifications. To bypass dm-verity corruption you need to use a custom LK.img (like Kaeru) or RO2RW and DFE NEO.
+- There are no recovery partition for Pissarro, it's in the boot image.
