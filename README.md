@@ -1,32 +1,37 @@
-# Pissarro-TWRP
-- Android 13+ (MIUI & HyperOS)
-- Fixed dm-verity corruption
+# ⟳ Pissarro TWRP
+- Android 13 (MIUI & HyperOS) Only
 - Removed AVB and encryption
+- Fixes dm-verity corruption at the kernel level
+- Always use stock vbmeta images
+- Do not flash Magisk or APatch from recovery. Always patch image from app and flash boot.img with fastboot.
 
-# Chronic problem with this device
-- LK image has hardcoded verifications; you need to use a custom LK.img (like Kaeru) and preloader or use RO2RW and DFE NEO to bypass dm-verity corruption and softbricks.
-- My personal suggestion is use RO2RW and DFE NEO to remove AVB and encryption from both boot.img and super.img
+# ❌ Not Supported
+- Encryption
+- Android 11/12
 
-# Installation on stock ROMs
-- Always use **stock vbmeta images**. Stock LK doesn't accept custom vbmeta images.
+# ⬇️ Installation (MIUI & HyperOS)
 - Download boot.img
 - fastboot flash boot_ab boot.img
 - Use RO2RW and DFE to disable AVB and encryption in your super.img
 - Format data
 - Done
 
-# Installation on custom ROMs and on a kernel that already includes TWRP/OFOX
+# 🔄 Installation on a kernel that already includes TWRP/OFOX
 - Download twrp-raw image
 - From recovery choose - install ramdisk
-- You may still need to disable encryption in your ROM (haven't tested)
 
-# Device List
+# 🔬 Not Tested
+- Android 15/16/17+ ROMs
+- Custom ROMs
+- Custom Kernels
+
+# 📱 Device List
 - Redmi Note 11 Pro+ 5G
 - Redmi Note 11 Pro
 - Redmi Note 11 Pro+
 - Xiaomi 11i
 - Xiaomi 11i Hypercharge
 
-# Tips
+# 📝 Notes
+- LK image has hardcoded verifications. To bypass dm-verity corruptions you need to use a custom LK.img (like Kaeru) RO2RW and DFE NEO.
 - As you may noticed there are no recovery partition for Pissarro, it's in the boot image.
-- Do not flash Magisk or APatch from recovery. Always patch image from app and flash from fastboot.
